@@ -11,8 +11,9 @@
 ![状态](https://img.shields.io/badge/%E7%8A%B6%E6%80%81-%E5%9C%A8%E7%BA%BF%E5%8F%AF%E4%BD%93%E9%AA%8C-16a34a?style=flat-square)
 ![场景](https://img.shields.io/badge/%E5%9C%BA%E6%99%AF-%E8%AF%BE%E5%A0%82%E4%BA%92%E5%8A%A8%20%C2%B7%20%E7%8F%AD%E7%BA%A7%E7%BB%8F%E8%90%A5-0f172a?style=flat-square)
 ![终端](https://img.shields.io/badge/%E7%BB%88%E7%AB%AF-%E6%89%8B%E6%9C%BA%20%C2%B7%20%E7%94%B5%E8%84%91%20%C2%B7%20%E6%95%99%E5%AE%A4%E5%A4%A7%E5%B1%8F-f59e0b?style=flat-square)
+[![IceCMS](https://img.shields.io/badge/IceCMS-%E9%A1%B9%E7%9B%AE%E6%A1%A3%E6%A1%88%E6%94%B6%E5%BD%95-0f172a?style=flat-square)](https://hayden-devlog-pc.xlaw.hk/project/class-call)
 
-[**🌐 立即在线体验 →**](https://class-call.xlaw.hk/)　·　[✨ 核心能力](#核心能力)　·　[🖼️ 界面巡礼](#界面巡礼)　·　[💬 反馈与合作](https://github.com/hayden0319/class-call/issues)
+[**🌐 立即在线体验 →**](https://class-call.xlaw.hk/)　·　[📚 在 IceCMS 看项目档案](https://hayden-devlog-pc.xlaw.hk/project/class-call)　·　[✨ 核心能力](#核心能力)　·　[🖼️ 界面巡礼](#界面巡礼)　·　[💬 提建议](https://github.com/hayden0319/class-call/issues/new/choose)
 
 </div>
 
@@ -142,10 +143,29 @@
 
 ---
 
-## 💬 反馈与合作
+## 📚 去 IceCMS，继续了解班级呼叫
 
-- **功能建议 / 使用反馈 / 演示或合作洽询**：欢迎提交 [GitHub Issues](https://github.com/hayden0319/class-call/issues)。
-- 如果班级呼叫正好解决了你的课堂小烦恼，欢迎点一颗 **Star ⭐**，让更多老师看见它。
+班级呼叫已经收录在 Hayden 的 **IceCMS · 纸本公开展**。如果试用后想了解更多，或者刚好也在做自己的产品，欢迎去项目档案和开发日志里逛逛：
+
+<div align="center">
+
+### [**📖 打开 IceCMS · 班级呼叫项目档案 →**](https://hayden-devlog-pc.xlaw.hk/project/class-call)
+
+[浏览全部作品与日志](https://hayden-devlog-pc.xlaw.hk/projects)　·　[阅读开发记录](https://hayden-devlog-pc.xlaw.hk/articles)
+
+</div>
+
+### 💬 把意见留下，让下一版更贴近课堂
+
+你的真实课堂，是最好的产品经理。欢迎告诉我们：
+
+- **用起来怎么样**：哪一步最顺手，哪一步还让你多点了两下？
+- **课堂上还需要什么**：哪个高频动作还在靠嗓子或纸笔硬扛？
+- **想怎么用在班里**：班主任日常、任课互动、公开课或学校试点，都可以聊聊。
+
+功能建议、使用反馈、演示或合作洽询，请提交到 **[班级呼叫 · GitHub Issues](https://github.com/hayden0319/class-call/issues/new/choose)**。IceCMS 纸本公展目前是只读档案，暂不直接接收留言；你的意见会先在这里沉淀，再整理进 IceCMS 的开发记录里。
+
+如果班级呼叫正好解决了你的课堂小烦恼，欢迎点一颗 **Star ⭐**，让更多老师看见它。
 
 <div align="center">
 

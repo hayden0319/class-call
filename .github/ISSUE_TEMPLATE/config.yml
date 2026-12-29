@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 📚 IceCMS · 班级呼叫项目档案与开发记录
+    url: https://hayden-devlog-pc.xlaw.hk/project/class-call
+    about: 想先了解它为什么这样设计、有哪些取舍与踩坑？来 IceCMS 看更多。
+  - name: 🌐 班级呼叫 · 在线体验
+    url: https://class-call.xlaw.hk/
+    about: 打开演示，实际操作一遍再来告诉我们感受。

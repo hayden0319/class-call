@@ -1,0 +1,81 @@
+name: 💬 班级呼叫 · 体验反馈与建议
+description: 分享一个真实课堂场景，或告诉我们哪里还能更好。
+title: "[反馈] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        谢谢你愿意帮班级呼叫变得更好。
+
+        请尽量说清一个具体场景，不用写成正式报告。提交即表示同意我们**在不公开个人身份信息的前提下**，将建议用于产品改进，并可能整理进 [IceCMS 开发记录](https://hayden-devlog-pc.xlaw.hk/project/class-call)。
+
+        **请勿填写真实学生、家长或学校的姓名、联系方式等敏感信息。**
+
+  - type: dropdown
+    id: role
+    attributes:
+      label: 你更像是
+      options:
+        - 班主任
+        - 任课老师
+        - 学校或机构管理者
+        - 家长或学生
+        - 产品 / 设计 / 开发同行
+        - 只是路过看看
+    validations:
+      required: true
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 这条反馈属于
+      options:
+        - 功能建议
+        - 体验改进
+        - 使用问题或疑似故障
+        - 课堂 / 班级应用案例
+        - 演示或合作咨询
+        - 其他
+    validations:
+      required: true
+
+  - type: input
+    id: scene
+    attributes:
+      label: 使用场景
+      description: 学段、学科或班级规模都可以，只要不涉及真实身份信息。
+      placeholder: 例如：小学三年级数学课前点名；或者：一位初一班主任的日常。
+
+  - type: textarea
+    id: feedback
+    attributes:
+      label: 你最想告诉我们的事
+      description: 发生了什么？哪一步不顺手？你希望它变成什么样？
+      placeholder: 不用客气，具体一点更有帮助。
+    validations:
+      required: true
+
+  - type: textarea
+    id: current
+    attributes:
+      label: 现在你是怎么解决的？（可选）
+      description: 纸笔、表格、另一款工具，或者还在硬扛，都可以聊。
+      placeholder: 目前的做法和它最让你头疼的地方。
+
+  - type: dropdown
+    id: share
+    attributes:
+      label: 如果建议可能被写进 IceCMS 开发日志，你希望
+      options:
+        - 愿意匿名或脱敏整理
+        - 仅作内部参考，不公开
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 内容已脱敏，不包含真实学生、家长、教师或学校的敏感身份信息。
+          required: true
